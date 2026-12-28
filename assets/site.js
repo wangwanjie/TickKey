@@ -45,9 +45,9 @@
       shotSub: "Mac 使用 AppKit，iPhone / iPad 使用 UIKit，两端共用验证码、存储与备份实现。界面支持简体中文、繁体中文与 English，语言和外观可热切换。",
       altMac: "TickKey Mac 主界面", altIos: "TickKey iPhone 主界面",
       featTitle: "日常够用，迁移顺手。",
-      ft1: "账户卡片", ft1d: "自适应卡片布局，搜索、单击复制、编辑与删除，圆饼倒计时一目了然。",
-      ft2: "扫码与剪贴板导入", ft2d: "手机相机扫描 otpauth 与迁移二维码；两端都可从二维码图片、剪贴板链接或截图导入，Mac 可把文件直接拖进窗口。",
-      ft3: "Google Authenticator 迁移", ft3d: "导入 Google Authenticator 迁移二维码与链接，也能导出分页的迁移二维码。",
+      ft1: "快速查看与拷贝", ft1d: "点按即拷贝，最后 10 秒预告下一个验证码；支持搜索、置顶与排序。Mac 可从菜单栏直接搜索拷贝。",
+      ft2: "扫码与导入", ft2d: "iPhone 相机扫码，Mac 直接扫描屏幕上的二维码；两端都支持二维码图片、剪贴板和文件，无法识别的条目单独列出。",
+      ft3: "从其他验证器迁移", ft3d: "连续扫描多页 Google Authenticator 迁移二维码，也可导入 Aegis、2FAS、Bitwarden 未加密导出的 JSON。",
       ft4: ".tickkey 加密备份", ft4d: "跨平台的密码加密备份。在访达中双击，或在「文件」、邮件、隔空投送中选择「用 TickKey 打开」即可导入。",
       ft5: "文本导入导出", ft5d: "逐行导入 otpauth URI 或迁移链接，兼容浏览器 Authenticator 插件导出的文本；可导出 otpauth 文本。",
       ft6: "精确去重", ft6d: "发行方、账户、规范化密钥、算法、位数、周期完全一致才视为重复，不同密钥都会保留。",
@@ -67,7 +67,7 @@
       st2: "打开 DMG，把 TickKey 拖进「应用程序」文件夹。",
       st3: "之后的新版本由内置的 Sparkle 自动获取，也可在设置中手动检查。",
       dlHistory: "历史版本与 SHA256SUMS 校验值 →",
-      footAria: "页脚链接", fMore: "VanJay 的更多作品", fIssues: "反馈问题", fReleases: "版本历史",
+      footAria: "页脚链接", fMore: "VanJay 的更多作品", fIssues: "反馈问题", fReleases: "版本历史", fSupport: "技术支持", fPrivacy: "隐私政策",
       latest: "最新版本 {v} · {d}", copied: "已复制 {c}（演示验证码）", copiedTag: "已复制"
     },
     "zh-TW": {
@@ -107,9 +107,9 @@
       shotSub: "Mac 使用 AppKit，iPhone / iPad 使用 UIKit，兩端共用驗證碼、儲存與備份實作。介面支援簡體中文、繁體中文與 English，語言和外觀可即時切換。",
       altMac: "TickKey Mac 主畫面", altIos: "TickKey iPhone 主畫面",
       featTitle: "日常夠用，搬家順手。",
-      ft1: "帳號卡片", ft1d: "自適應卡片版面，搜尋、按一下拷貝、編輯與刪除，圓餅倒數一目了然。",
-      ft2: "掃描與剪貼簿匯入", ft2d: "以手機相機掃描 otpauth 與轉移 QR Code；兩端都能從 QR Code 圖片、剪貼簿連結或截圖匯入，Mac 可把檔案直接拖進視窗。",
-      ft3: "Google Authenticator 轉移", ft3d: "匯入 Google Authenticator 轉移 QR Code 與連結，也能匯出分頁的轉移 QR Code。",
+      ft1: "快速查看與拷貝", ft1d: "點按即拷貝，最後 10 秒預告下一個驗證碼；支援搜尋、置頂與排序。Mac 可從選單列直接搜尋拷貝。",
+      ft2: "掃描與匯入", ft2d: "iPhone 相機掃描，Mac 直接掃描螢幕上的 QR Code；兩端都支援 QR Code 圖片、剪貼簿和檔案，無法辨識的項目會單獨列出。",
+      ft3: "從其他驗證器搬家", ft3d: "連續掃描多頁 Google Authenticator 遷移 QR Code，也可匯入 Aegis、2FAS、Bitwarden 未加密匯出的 JSON。",
       ft4: ".tickkey 加密備份", ft4d: "跨平台的密碼加密備份。在 Finder 中按兩下，或在「檔案」、郵件、AirDrop 中選擇「以 TickKey 打開」即可匯入。",
       ft5: "文字匯入匯出", ft5d: "逐行匯入 otpauth URI 或轉移連結，相容瀏覽器 Authenticator 擴充功能匯出的文字；可匯出 otpauth 文字。",
       ft6: "精確去除重複", ft6d: "發行者、帳號、正規化金鑰、演算法、位數、週期完全一致才視為重複，不同金鑰都會保留。",
@@ -129,7 +129,7 @@
       st2: "打開 DMG，把 TickKey 拖進「應用程式」檔案夾。",
       st3: "之後的新版本由內建的 Sparkle 自動取得，也可在設定中手動檢查。",
       dlHistory: "歷史版本與 SHA256SUMS 校驗值 →",
-      footAria: "頁尾連結", fMore: "VanJay 的更多作品", fIssues: "回報問題", fReleases: "版本紀錄",
+      footAria: "頁尾連結", fMore: "VanJay 的更多作品", fIssues: "回報問題", fReleases: "版本紀錄", fSupport: "技術支援", fPrivacy: "隱私權政策",
       latest: "最新版本 {v} · {d}", copied: "已拷貝 {c}（展示用驗證碼）", copiedTag: "已拷貝"
     },
     en: {
@@ -169,9 +169,9 @@
       shotSub: "AppKit on Mac and UIKit on iPhone / iPad, sharing the same code generation, storage and backup engine. The interface comes in Simplified Chinese, Traditional Chinese and English, with live language and appearance switching.",
       altMac: "TickKey main window on Mac", altIos: "TickKey main screen on iPhone",
       featTitle: "Covers the everyday. Makes switching easy.",
-      ft1: "Account cards", ft1d: "Adaptive cards with search, click-to-copy, edit and delete, plus a pie countdown you can read at a glance.",
-      ft2: "Scan & clipboard import", ft2d: "Scan otpauth and migration QR codes with the iPhone camera. Both apps import from QR images, clipboard links or screenshots, and the Mac accepts dropped files.",
-      ft3: "Google Authenticator migration", ft3d: "Import Google Authenticator migration QR codes and links, and export paged migration QR codes.",
+      ft1: "View and copy, fast", ft1d: "Tap to copy, with a preview of the next code in the last 10 seconds. Search, pin and sort. On Mac, copy straight from the menu bar.",
+      ft2: "Scan and import", ft2d: "Scan with the iPhone camera, or scan a QR code right on your Mac’s screen. Images, clipboard and files work on both, and unreadable entries are listed separately.",
+      ft3: "Move from another app", ft3d: "Scan multi-page Google Authenticator transfer codes in one go, or import unencrypted JSON from Aegis, 2FAS and Bitwarden.",
       ft4: ".tickkey encrypted backups", ft4d: "Password-encrypted backups that work across platforms. Double-click in Finder, or choose “Open in TickKey” from Files, Mail or AirDrop to import.",
       ft5: "Text import & export", ft5d: "Import otpauth URIs or migration links line by line, including text exported by browser Authenticator extensions. Export as otpauth text.",
       ft6: "Precise de-duplication", ft6d: "Entries count as duplicates only when issuer, account, normalized secret, algorithm, digits and period all match; different secrets are kept.",
@@ -191,7 +191,7 @@
       st2: "Open the DMG and drag TickKey into the Applications folder.",
       st3: "New versions arrive through the built-in Sparkle updater, or check manually in Settings.",
       dlHistory: "Release history and SHA256SUMS →",
-      footAria: "Footer links", fMore: "More by VanJay", fIssues: "Feedback", fReleases: "Releases",
+      footAria: "Footer links", fMore: "More by VanJay", fIssues: "Feedback", fReleases: "Releases", fSupport: "Support", fPrivacy: "Privacy",
       latest: "Latest {v} · {d}", copied: "Copied {c} (demo code)", copiedTag: "Copied"
     }
   };

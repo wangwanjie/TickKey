@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TickKey 技术支持 · Support</title>
+<meta name="description" content="TickKey 常见问题与反馈方式。">
+<link rel="icon" type="image/png" href="assets/icon-256.png">
+<link rel="stylesheet" href="assets/site.css">
+<style>main.doc{max-width:760px;margin:0 auto;padding:120px 24px 80px;line-height:1.75}
+.doc h1{font-size:32px;margin:0 0 8px}.doc h2{font-size:20px;margin:36px 0 8px}.doc p,.doc li{color:var(--ink-2)}
+.doc .date{color:var(--muted)}.doc ul{padding-left:20px;list-style:disc}.doc nav{margin-bottom:28px;display:flex;gap:16px}.doc a{color:var(--blue-txt)}
+.js .doc article{display:none}.js .doc article.on{display:block}</style>
+<script>
+  // 语言取自 ?lang=，其次为浏览器语言；禁用脚本时三种语言依次显示
+  var root = document.documentElement;
+  root.classList.add("js");
+  if (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) { root.dataset.theme = "dark"; }
+  function show(lang) {
+    document.querySelectorAll(".doc article").forEach(function (a) { a.classList.toggle("on", a.id === lang); });
+    root.lang = lang;
+  }
+  addEventListener("DOMContentLoaded", function () {
+    var want = new URLSearchParams(location.search).get("lang") || navigator.language || "en";
+    show(/^zh/i.test(want) ? (/tw|hk|mo|hant/i.test(want) ? "zh-Hant" : "zh-Hans") : "en");
+    document.querySelectorAll("[data-to]").forEach(function (b) { b.onclick = function (e) { e.preventDefault(); show(b.dataset.to); }; });
+  });
+</script>
+</head>
+<body>
+<main class="doc">
+<nav><a href="./">TickKey</a><a href="?lang=zh-Hans" data-to="zh-Hans">简体</a><a href="?lang=zh-Hant" data-to="zh-Hant">繁體</a><a href="?lang=en" data-to="en">English</a></nav>
+<article lang="zh-Hans" id="zh-Hans"><h1>TickKey 技术支持</h1><h2>怎么添加账户？</h2><p>在网站的两步验证设置页打开二维码，iPhone 点“+ › 扫描二维码”，Mac 选“扫描屏幕上的二维码”（macOS 14 及更新系统）。也可以手动输入网站提供的设置密钥。</p><h2>怎么从其他验证器迁移？</h2><p>Google Authenticator：选择“转移账户 › 导出”，用 TickKey 连续扫描全部二维码。Aegis、2FAS、Bitwarden：导出未加密的 JSON，再用“从文件导入”打开。</p><h2>怎么换手机或在 Mac 上使用？</h2><p>在设置中选择“创建加密备份”，把文件隔空投送到新设备，用 TickKey 打开并输入密码。备份密码无法找回，请妥善保管。</p><h2>网站提示验证码错误怎么办？</h2><p>验证码由当前时间计算，请在系统设置中打开“自动设置日期与时间”，然后使用刚刷新的验证码。</p><h2>删除应用后还能恢复账户吗？</h2><p>只能通过之前导出的备份恢复。账户只保存在本机，我们无法帮你找回。</p><h2>仍有问题？</h2><p>请在 <a href="https://github.com/wangwanjie/TickKey/issues">GitHub Issues</a> 描述现象和系统版本。请不要发送密钥、验证码或二维码截图。</p></article><article lang="zh-Hant" id="zh-Hant"><h1>TickKey 技術支援</h1><h2>怎麼加入帳戶？</h2><p>在網站的兩步驟驗證設定頁打開 QR 碼，iPhone 點「+ › 掃描 QR 碼」，Mac 選「掃描螢幕上的 QR 碼」（macOS 14 及更新系統）。也可以手動輸入網站提供的設定金鑰。</p><h2>怎麼從其他驗證器遷移？</h2><p>Google Authenticator：選擇「轉移帳戶 › 匯出」，用 TickKey 連續掃描全部 QR 碼。Aegis、2FAS、Bitwarden：匯出未加密的 JSON，再用「從檔案匯入」打開。</p><h2>怎麼換手機或在 Mac 上使用？</h2><p>在設定中選擇「建立加密備份」，把檔案 AirDrop 到新裝置，用 TickKey 打開並輸入密碼。備份密碼無法找回，請妥善保管。</p><h2>網站提示驗證碼錯誤怎麼辦？</h2><p>驗證碼由目前時間計算，請在系統設定中開啟「自動設定日期與時間」，然後使用剛更新的驗證碼。</p><h2>刪除 App 後還能還原帳戶嗎？</h2><p>只能透過之前匯出的備份還原。帳戶只儲存在本機，我們無法幫你找回。</p><h2>仍有問題？</h2><p>請在 <a href="https://github.com/wangwanjie/TickKey/issues">GitHub Issues</a> 描述現象和系統版本。請不要傳送金鑰、驗證碼或 QR 碼截圖。</p></article><article lang="en" id="en"><h1>TickKey Support</h1><h2>How do I add an account?</h2><p>Open the QR code on the website’s two-factor settings page. On iPhone tap + › Scan QR Code. On Mac choose Scan QR Code on Screen (macOS 14 or later). You can also type the setup key the website gives you.</p><h2>How do I move from another authenticator?</h2><p>Google Authenticator: choose Transfer accounts › Export and scan every code with TickKey. Aegis, 2FAS and Bitwarden: export unencrypted JSON, then use Import from File.</p><h2>How do I switch devices or use my Mac too?</h2><p>In Settings choose Create Encrypted Backup, AirDrop the file to the other device, open it with TickKey and enter the password. A backup password can’t be recovered, so keep it safe.</p><h2>A website rejects my code. What now?</h2><p>Codes depend on the current time. Turn on “Set Automatically” under Date &amp; Time in system settings, then use a freshly generated code.</p><h2>Can I recover accounts after deleting the app?</h2><p>Only from a backup you exported earlier. Accounts exist only on your device, so we can’t recover them for you.</p><h2>Still stuck?</h2><p>Describe the problem and your system version on <a href="https://github.com/wangwanjie/TickKey/issues">GitHub Issues</a>. Never send secrets, codes or screenshots of QR codes.</p></article>
+</main>
+</body>
+</html>

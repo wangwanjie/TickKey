@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TickKey 隐私政策 · Privacy Policy</title>
+<meta name="description" content="TickKey 不收集任何数据，账户只加密保存在你的设备上。">
+<link rel="icon" type="image/png" href="assets/icon-256.png">
+<link rel="stylesheet" href="assets/site.css">
+<style>main.doc{max-width:760px;margin:0 auto;padding:120px 24px 80px;line-height:1.75}
+.doc h1{font-size:32px;margin:0 0 8px}.doc h2{font-size:20px;margin:36px 0 8px}.doc p,.doc li{color:var(--ink-2)}
+.doc .date{color:var(--muted)}.doc ul{padding-left:20px;list-style:disc}.doc nav{margin-bottom:28px;display:flex;gap:16px}.doc a{color:var(--blue-txt)}
+.js .doc article{display:none}.js .doc article.on{display:block}</style>
+<script>
+  // 语言取自 ?lang=，其次为浏览器语言；禁用脚本时三种语言依次显示
+  var root = document.documentElement;
+  root.classList.add("js");
+  if (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) { root.dataset.theme = "dark"; }
+  function show(lang) {
+    document.querySelectorAll(".doc article").forEach(function (a) { a.classList.toggle("on", a.id === lang); });
+    root.lang = lang;
+  }
+  addEventListener("DOMContentLoaded", function () {
+    var want = new URLSearchParams(location.search).get("lang") || navigator.language || "en";
+    show(/^zh/i.test(want) ? (/tw|hk|mo|hant/i.test(want) ? "zh-Hant" : "zh-Hans") : "en");
+    document.querySelectorAll("[data-to]").forEach(function (b) { b.onclick = function (e) { e.preventDefault(); show(b.dataset.to); }; });
+  });
+</script>
+</head>
+<body>
+<main class="doc">
+<nav><a href="./">TickKey</a><a href="?lang=zh-Hans" data-to="zh-Hans">简体</a><a href="?lang=zh-Hant" data-to="zh-Hant">繁體</a><a href="?lang=en" data-to="en">English</a></nav>
+<article lang="zh-Hans" id="zh-Hans"><h1>TickKey 隐私政策</h1><p class="date">生效日期：2026 年 12 月 28 日</p><h2>我们不收集任何数据</h2><p>TickKey 没有账户系统、服务端、广告或分析工具。开发者无法看到你的账户、密钥、验证码或使用情况。</p><h2>数据保存在哪里</h2><p>账户名称和密钥使用 AES-256-GCM 加密后只保存在你的设备上，加密密钥保存在系统钥匙串中，不同步到 iCloud。删除应用会移除账户数据库。</p><h2>权限用途</h2><ul><li>相机（iPhone / iPad）：扫描二维码添加账户，画面只在本机识别，不会保存。</li><li>屏幕录制（Mac，可选）：仅在你选择“扫描屏幕上的二维码”时截取一次屏幕，在内存中识别后立即丢弃。</li><li>面容 ID / 触控 ID：可选的解锁保护，由系统完成验证，应用不会获得生物特征数据。</li><li>照片、文件与剪贴板：只读取你主动选择或粘贴的内容。</li></ul><h2>网络</h2><p>App Store 版本不会发起网络请求。从 GitHub 下载的 Mac 版会连接 GitHub 检查更新，可在设置中关闭，请求不包含账户信息。</p><h2>导出的文件</h2><p>导出由你主动发起，文件保存或发送到哪里由你决定。未加密的文本和二维码包含密钥，请妥善保管。</p><h2>儿童隐私</h2><p>TickKey 不收集任何人的个人信息，包括儿童。</p><h2>联系我们</h2><p>如有疑问，请在 <a href="https://github.com/wangwanjie/TickKey/issues">GitHub Issues</a> 联系我们。政策变更会更新在本页面。</p></article><article lang="zh-Hant" id="zh-Hant"><h1>TickKey 隱私權政策</h1><p class="date">生效日期：2026 年 12 月 28 日</p><h2>我們不收集任何資料</h2><p>TickKey 沒有帳戶系統、伺服器、廣告或分析工具。開發者無法看到你的帳戶、金鑰、驗證碼或使用情況。</p><h2>資料儲存在哪裡</h2><p>帳戶名稱和金鑰以 AES-256-GCM 加密後只儲存在你的裝置上，加密金鑰儲存在系統鑰匙圈中，不會同步到 iCloud。刪除 App 會移除帳戶資料庫。</p><h2>權限用途</h2><ul><li>相機（iPhone / iPad）：掃描 QR 碼加入帳戶，畫面只在本機辨識，不會儲存。</li><li>螢幕錄製（Mac，選用）：僅在你選擇「掃描螢幕上的 QR 碼」時擷取一次螢幕，在記憶體中辨識後立即捨棄。</li><li>Face ID / Touch ID：選用的解鎖保護，由系統完成驗證，App 不會取得生物特徵資料。</li><li>照片、檔案與剪貼板：只讀取你主動選擇或貼上的內容。</li></ul><h2>網路</h2><p>App Store 版本不會發出網路請求。從 GitHub 下載的 Mac 版會連線 GitHub 檢查更新，可在設定中關閉，請求不包含帳戶資訊。</p><h2>匯出的檔案</h2><p>匯出由你主動進行，檔案儲存或傳送到哪裡由你決定。未加密的文字和 QR 碼包含金鑰，請妥善保管。</p><h2>兒童隱私</h2><p>TickKey 不收集任何人的個人資訊，包括兒童。</p><h2>聯絡我們</h2><p>如有疑問，請在 <a href="https://github.com/wangwanjie/TickKey/issues">GitHub Issues</a> 與我們聯絡。政策變更會更新在本頁面。</p></article><article lang="en" id="en"><h1>TickKey Privacy Policy</h1><p class="date">Effective December 28, 2026</p><h2>We collect no data</h2><p>TickKey has no account system, server, ads or analytics. The developer cannot see your accounts, secrets, codes or usage.</p><h2>Where your data lives</h2><p>Account names and secrets are encrypted with AES-256-GCM and stored only on your device. The encryption key is kept in the system keychain and does not sync to iCloud. Deleting the app removes the account database.</p><h2>Why permissions are used</h2><ul><li>Camera (iPhone and iPad): scans QR codes to add accounts. Images are processed on the device and never saved.</li><li>Screen Recording (Mac, optional): captures the screen once when you choose Scan QR Code on Screen. The image is read in memory and discarded.</li><li>Face ID and Touch ID: optional app lock. The system performs the check and the app never receives biometric data.</li><li>Photos, files and clipboard: only what you choose or paste is read.</li></ul><h2>Network</h2><p>The App Store version makes no network requests. The Mac version downloaded from GitHub contacts GitHub to check for updates. You can turn this off in Settings, and requests contain no account information.</p><h2>Exported files</h2><p>You start every export and decide where the file goes. Unencrypted text and QR codes contain your secrets, so keep them safe.</p><h2>Children</h2><p>TickKey collects no personal information from anyone, including children.</p><h2>Contact</h2><p>Questions? Reach us on <a href="https://github.com/wangwanjie/TickKey/issues">GitHub Issues</a>. Changes to this policy are posted on this page.</p></article>
+</main>
+</body>
+</html>

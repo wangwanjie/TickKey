@@ -11,7 +11,8 @@
 <p align="center">
   <a href="https://wangwanjie.github.io/TickKey/">主页</a> ·
   <a href="https://github.com/wangwanjie/TickKey/releases/latest">下载</a> ·
-  <a href="https://github.com/wangwanjie/TickKey/issues">反馈</a>
+  <a href="https://github.com/wangwanjie/TickKey/issues">反馈</a> ·
+  <a href="https://wangwanjie.github.io/TickKey/privacy.html">隐私政策</a>
 </p>
 
 <p align="center">
@@ -38,16 +39,15 @@ iOS 版暂未上架 App Store。Release 中的 `TickKey-x.y.z-iOS-AdHoc.ipa` 为
 
 ## 功能
 
-- 自适应账户卡片，搜索、单击复制、编辑、删除与圆饼倒计时。
-- 可选解锁保护：启动、回到前台或锁屏后需通过面容 ID、触控 ID 或设备密码解锁；Mac 可用 ⌘L 立即锁定。
-- iOS 和 Mac 均支持多选、全选和反选，批量操作仅限删除；选择范围为当前搜索结果。超过 5 项或全选删除时，提醒不可恢复及提前备份，并要求两次确认。
-- 手机相机扫描标准 `otpauth://totp` 与 Google Authenticator 迁移二维码；两端都可从二维码图片和剪贴板（链接或截图）导入，Mac 支持把文件或图片直接拖进窗口。
-- 文本文件支持逐行导入 otpauth URI 或 Google Authenticator 迁移链接；支持 otpauth 文本导出和跨平台密码加密 `.tickkey` 备份。
-- 在访达中双击、拖到 Dock 图标，或在 iPhone「文件」、邮件、聊天、隔空投送中选择「用 TickKey 打开」，即可导入 `.tickkey` 备份。
-- 完全一致的发行方、账户、规范化密钥、算法、位数、周期才去重；不同密钥保留。
-- 兼容浏览器 Authenticator 插件导出的 otpauth 文本，包括有发行方但未填写账户名称的条目。
-- 单个账户二维码、全部账户二维码和分页的 Google Authenticator 迁移二维码导出。
-- 简体中文、繁体中文、English，语言和外观热切换。
+- **查看与拷贝**：点击账户即拷贝验证码；圆饼倒计时，最后 10 秒预告下一个验证码；搜索、置顶、拖动排序或按名称排序。
+- **Mac 菜单栏面板**：不打开主窗口即可搜索和拷贝；切换到其他应用时验证码保持显示。
+- **添加账户**：iPhone 相机扫码；Mac 扫描屏幕上的二维码（macOS 14+）；两端都支持二维码图片、剪贴板、文件、手动输入，以及打开 `otpauth://` 链接（iOS 需先在系统设置中把验证码应用设为 TickKey）。
+- **从其他验证器迁移**：Google Authenticator 迁移二维码（可连续扫描多页）、otpauth 文本、Aegis / 2FAS / Bitwarden 未加密 JSON。无法识别的条目单独列出，不影响其余账户。
+- **去重**：发行方、账户、密钥、算法、位数、周期完全一致才视为重复。
+- **导出**：密码加密的 `.tickkey` 备份（iOS 与 Mac 通用）、otpauth 文本、逐个二维码、Google Authenticator 迁移二维码。
+- **安全**：可选面容 ID / 触控 ID / 密码解锁与自动锁定时间；可隐藏验证码，点击时才显示。
+- **批量删除**：全选、反选仅作用于当前搜索结果；超过 5 项或全选时需要确认两次。
+- 简体中文、繁體中文、English；浅色与深色外观即时切换；Mac 通过 Sparkle 自动更新。
 
 ## 数据与安全
 
@@ -55,7 +55,7 @@ iOS 版暂未上架 App Store。Release 中的 `TickKey-x.y.z-iOS-AdHoc.ipa` 为
 
 剪贴板验证码 30 秒后清理；Mac 仅在剪贴板没有被其他内容覆盖时清理，并标记为敏感临时内容，遵循约定的剪贴板管理工具不会记录。开启解锁保护后，身份验证由系统完成，应用不保存生物特征或设备密码。iOS 禁止验证码通过通用剪贴板跨设备传播；失去活动状态时遮挡界面。文本和二维码包含真实密钥，应像密码一样保管。
 
-支持标准 TOTP URI（SHA-1 / SHA-256 / SHA-512，6–8 位，1–300 秒）和 Google Authenticator migration 批量二维码；不支持 HOTP。Google 格式仅能导出 30 秒周期的 6 位或 8 位账户，遇到无法表示的账户会明确报错。文本文件中的任何无效行都会使整个导入失败。批量导出始终包含所有账户，搜索不会改变导出范围。目前未经过独立安全审计。
+支持标准 TOTP URI（SHA-1 / SHA-256 / SHA-512，6–8 位，1–300 秒）和 Google Authenticator migration 批量二维码；不支持 HOTP。Google 格式仅能导出 30 秒周期的 6 位或 8 位账户，其余账户会单独列出。文本文件中无法识别的行会跳过并报告行号。批量导出始终包含所有账户，搜索不会改变导出范围。目前未经过独立安全审计。
 
 ## 系统要求
 
@@ -64,4 +64,4 @@ iOS 版暂未上架 App Store。Release 中的 `TickKey-x.y.z-iOS-AdHoc.ipa` 为
 
 ## 反馈
 
-问题与建议请提交到 [Issues](https://github.com/wangwanjie/TickKey/issues)，应用设置中的「在 GitHub 提问题和建议」也会打开这里。各版本更新内容见 [Releases](https://github.com/wangwanjie/TickKey/releases)。
+问题与建议请提交到 [Issues](https://github.com/wangwanjie/TickKey/issues)，应用设置中的「在 GitHub 反馈问题和建议」也会打开这里。各版本更新内容见 [Releases](https://github.com/wangwanjie/TickKey/releases)。
