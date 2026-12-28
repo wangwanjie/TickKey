@@ -28,8 +28,8 @@ Mac 版为 Apple 芯片和 Intel 芯片分别提供安装包：
 
 | 芯片 | 下载最新版 |
 | --- | --- |
-| Apple 芯片（M1 及更新） | [TickKey-2.0.0-arm64.dmg](https://github.com/wangwanjie/TickKey/releases/download/v2.0.0/TickKey-2.0.0-arm64.dmg) |
-| Intel 芯片 | [TickKey-2.0.0-x86_64.dmg](https://github.com/wangwanjie/TickKey/releases/download/v2.0.0/TickKey-2.0.0-x86_64.dmg) |
+| Apple 芯片（M1 及更新） | [TickKey-2.0.1-arm64.dmg](https://github.com/wangwanjie/TickKey/releases/download/v2.0.1/TickKey-2.0.1-arm64.dmg) |
+| Intel 芯片 | [TickKey-2.0.1-x86_64.dmg](https://github.com/wangwanjie/TickKey/releases/download/v2.0.1/TickKey-2.0.1-x86_64.dmg) |
 
 不确定是哪种芯片时，打开「苹果菜单 › 关于本机」，看「芯片」或「处理器」一栏。历史版本、校验值（`SHA256SUMS`）见 [Releases](https://github.com/wangwanjie/TickKey/releases)。
 

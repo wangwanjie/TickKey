@@ -3,13 +3,13 @@
     <channel>
         <title>TickKey</title>
         <item>
-            <title>2.0.0</title>
-            <pubDate>Mon, 28 Dec 2026 11:05:28 +0800</pubDate>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+            <title>2.0.1</title>
+            <pubDate>Mon, 28 Dec 2026 12:34:36 +0800</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://github.com/wangwanjie/TickKey/releases/download/v2.0.0/TickKey-2.0.0.md</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/wangwanjie/TickKey/releases/download/v2.0.0/TickKey-2.0.0-arm64.dmg" type="application/octet-stream" sparkle:edSignature="K6EVNbidJNHAFnpnOBipGTCFdFjMhhNarrtM1iy1Z9rZa/v/V7bjrgEH90qs3NiqSO5chXATGGPOWqArMPtpCg==" length="3397063"/>
+            <sparkle:releaseNotesLink>https://github.com/wangwanjie/TickKey/releases/download/v2.0.1/TickKey-2.0.1.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/wangwanjie/TickKey/releases/download/v2.0.1/TickKey-2.0.1-arm64.dmg" type="application/octet-stream" sparkle:edSignature="z4lz+wXTS82OXeV0zxuBOKvo42DCeH7i5qjPNEEsliqfz5FI48QZo+cg+p2XBrdux/dup7taGxoq/S/c/5C6BA==" length="3397024"/>
         </item>
     </channel>
 </rss>
